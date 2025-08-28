@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MyGreens — микрозелень</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <nav class="nav wrap">
+      <a href="#hero" class="logo">MyGreens</a>
+      <a href="#products">Товары</a>
+      <a href="#about">О нас</a>
+      <a href="#contacts">Контакты</a>
+      <a href="#cart" class="btn small">🧺 Корзина <span id="cartCount">0</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="wrap center">
+        <h1>Свежая микрозелень MyGreens</h1>
+        <p>Здоровое питание каждый день прямо с грядки</p>
+        <a href="https://t.me/lubovzgr" target="_blank" class="btn">Заказать в Telegram @lubovzgr</a>
+      </div>
+    </section>
+
+    <section id="products" class="section">
+      <div class="wrap">
+        <h2>Наши товары</h2>
+        <div id="productGrid" class="grid"></div>
+      </div>
+    </section>
+
+    <section id="about" class="section alt">
+      <div class="wrap">
+        <h2>Почему микрозелень?</h2>
+        <p>Микрозелень — молодые побеги с высокой концентрацией пользы. Мы выращиваем без химии и срезаем в день заказа.</p>
+        <img src="images/about.jpg" alt="О нас" class="about">
+      </div>
+    </section>
+
+    <section id="cart" class="section alt">
+      <div class="wrap">
+        <h2>Корзина</h2>
+        <div id="cartView"></div>
+        <form id="checkoutForm" class="form" style="margin-top:16px;display:none;">
+          <h3>Оформление заказа</h3>
+          <label>Имя <input name="name" required></label>
+          <label>Телефон <input name="phone" required></label>
+          <button class="btn" type="submit">Отправить заказ</button>
+          <p class="muted small">Мы свяжемся с вами для уточнения деталей. Доставка бесплатно от 3-х боксов.</p>
+        </form>
+        <p id="orderSuccess" style="display:none;">Спасибо! В ближайшее время мы с вами свяжемся для уточнения деталей заказа.</p>
+      </div>
+    </section>
+
+    <section id="contacts" class="section">
+      <div class="wrap">
+        <h2>Контакты</h2>
+        <ul>
+          <li><strong>Телефон:</strong> 8-923-375-78-25</li>
+          <li><strong>Telegram:</strong> <a href="https://t.me/lubovzgr" target="_blank">@lubovzgr</a></li>
+          <li><strong>Доставка:</strong> бесплатно от 3-х боксов</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p>© <span id="year"></span> MyGreens</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

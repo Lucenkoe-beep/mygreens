@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Кресс-салат",
+    "price": 190,
+    "desc": "Свежая микрозелень, срез в день заказа",
+    "image": "images/products/1.jpg"
+  },
+  {
+    "title": "Базилик",
+    "price": 260,
+    "desc": "Свежая микрозелень, срез в день заказа",
+    "image": "images/products/2.jpg"
+  },
+  {
+    "title": "Подсолнух",
+    "price": 170,
+    "desc": "Свежая микрозелень, срез в день заказа",
+    "image": "images/products/3.jpg"
+  },
+  {
+    "title": "Редис Санго",
+    "price": 220,
+    "desc": "Свежая микрозелень, срез в день заказа",
+    "image": "images/products/4.jpg"
+  },
+  {
+    "title": "Брокколи",
+    "price": 230,
+    "desc": "Свежая микрозелень, срез в день заказа",
+    "image": "images/products/5.jpg"
+  },
+  {
+    "title": "Кинза",
+    "price": 190,
+    "desc": "Свежая микрозелень, срез в день заказа",
+    "image": "images/products/6.jpg"
+  },
+  {
+    "title": "Капуста краснокочанная",
+    "price": 220,
+    "desc": "Свежая микрозелень, срез в день заказа",
+    "image": "images/products/7.jpg"
+  },
+  {
+    "title": "Рукола",
+    "price": 220,
+    "desc": "Свежая микрозелень, срез в день заказа",
+    "image": "images/products/8.jpg"
+  },
+  {
+    "title": "Редис Чайна Роуз",
+    "price": 220,
+    "desc": "Свежая микрозелень, срез в день заказа",
+    "image": "images/products/9.jpg"
+  },
+  {
+    "title": "Горошек",
+    "price": 170,
+    "desc": "Свежая микрозелень, срез в день заказа",
+    "image": "images/products/10.jpg"
+  }
+]
